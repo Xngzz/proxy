@@ -59,6 +59,7 @@ Apple策略=select, 美国节点, img-url=https://raw.githubusercontent.com/Orz-
 FINAL, 香港手动策略
 
 [Remote Rule]
+https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/apple_cn.lsr, policy=DIRECT, tag=Apple 中国区直连, enabled=true
 https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/testflight.lsr, policy=Apple策略, tag=TestFlight, enabled=true
 https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/appstore.lsr, policy=Apple策略, tag=Apple App Store, enabled=true
 https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/apple.list, policy=Apple策略, tag=Apple 全量规则, enabled=true
