@@ -59,8 +59,8 @@ Apple策略=select, 美国节点, img-url=https://raw.githubusercontent.com/Orz-
 FINAL, 香港手动策略
 
 [Remote Rule]
-https://raw.githubusercontent.com/Xngzz/proxy/main/apple.list, policy=Apple策略, tag=Apple 全量规则, enabled=true
-https://raw.githubusercontent.com/Xngzz/proxy/main/apple_domain.list, policy=Apple策略, tag=Apple 域名补充, enabled=true
+https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/apple.list, policy=Apple策略, tag=Apple 全量规则, enabled=true
+https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/apple_domain.list, policy=Apple策略, tag=Apple 域名补充, enabled=true
 https://raw.githubusercontent.com/am-tmac/loon-rules/main/SiriAI-US.list, policy=Apple策略, tag=Apple Siri AI, enabled=true
 https://kelee.one/Tool/Loon/Lsr/TikTok.lsr, policy=全球手动策略, tag=TikTok, enabled=true
 https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy=全球手动策略, tag=AI, enabled=true
