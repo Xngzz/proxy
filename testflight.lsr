@@ -1,0 +1,10 @@
+# Name = TestFlight
+# Author = Xngzz
+# REPO = https://github.com/Xngzz/proxy
+# Purpose = TestFlight access in mainland China
+# Total = 5
+DOMAIN,beta.apple.com
+DOMAIN,testflight.apple.com
+DOMAIN-SUFFIX,beta.apple.com
+DOMAIN-SUFFIX,testflight.apple.com
+DOMAIN-KEYWORD,testflight
