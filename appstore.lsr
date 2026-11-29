@@ -1,0 +1,9 @@
+# Name = App Store
+# Author = Xngzz
+# REPO = https://github.com/Xngzz/proxy
+# Purpose = App Store access in mainland China
+# Total = 4
+DOMAIN,apps.apple.com
+DOMAIN,itunes.apple.com
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,itunes.apple.com
