@@ -76,9 +76,9 @@ https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/region_splitter.lsr, policy=DIRECT,
 
 [Rewrite]
 # Google 搜索区域跳转统一到全球入口，避免 google.cn / g.cn / 香港 / 日本区域跳转
-^https?:\/\/(www\.)?(g|google)\.cn https://www.google.com/ncr 302
-^https?:\/\/www\.google\.com\.hk\/ https://www.google.com/ncr 302
-^https?:\/\/www\.google\.co\.jp\/ https://www.google.com/ncr 302
+^https?:\/\/(www\.)?(g|google)\.cn(\/.*)?$ https://www.google.com$3 302
+^https?:\/\/www\.google\.com\.hk(\/.*)?$ https://www.google.com$1 302
+^https?:\/\/www\.google\.co\.jp(\/.*)?$ https://www.google.com$1 302
 
 [Script]
 
