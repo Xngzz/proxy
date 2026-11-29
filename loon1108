@@ -61,13 +61,13 @@ FINAL, 香港手动策略
 [Remote Rule]
 https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/apple.list, policy=Apple策略, tag=Apple 全量规则, enabled=true
 https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/apple_domain.list, policy=Apple策略, tag=Apple 域名补充, enabled=true
-https://raw.githubusercontent.com/am-tmac/loon-rules/main/SiriAI-US.list, policy=Apple策略, tag=Apple Siri AI, enabled=true
-https://kelee.one/Tool/Loon/Lsr/TikTok.lsr, policy=全球手动策略, tag=TikTok, enabled=true
-https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy=全球手动策略, tag=AI, enabled=true
-https://kelee.one/Tool/Loon/Lsr/SpeedtestInternational.lsr, policy=全球手动策略, tag=Speedtest Intl, enabled=true
-https://rule.kelee.one/Loon/Netflix.lsr, policy=新国手动策略, tag=Netflix, enabled=true
-https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr, policy=DIRECT, tag=LAN, enabled=true
-https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
+https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/siri_ai.list, policy=Apple策略, tag=Apple Siri AI, enabled=true
+https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/tiktok.lsr, policy=全球手动策略, tag=TikTok, enabled=true
+https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/ai.lsr, policy=全球手动策略, tag=AI, enabled=true
+https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/speedtest_international.lsr, policy=全球手动策略, tag=Speedtest Intl, enabled=true
+https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/netflix.lsr, policy=新国手动策略, tag=Netflix, enabled=true
+https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/lan_splitter.lsr, policy=DIRECT, tag=LAN, enabled=true
+https://cdn.jsdelivr.net/gh/Xngzz/proxy@main/region_splitter.lsr, policy=DIRECT, tag=CN REGION, enabled=true
 
 [Host]
 
